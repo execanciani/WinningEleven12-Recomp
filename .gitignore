@@ -1,0 +1,27 @@
+# User-supplied proprietary material
+original/*
+!original/README.md
+extracted/*
+!extracted/README.md
+generated/
+games/
+
+# Build and runtime output
+build/
+dist/
+logs/
+*.ps2
+*.sav
+*.state
+
+# Dependency sources and downloaded toolchains are restored by scripts/setup.ps1
+third_party/*
+!third_party/README.md
+
+# Editors and Python
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+
+/saves/

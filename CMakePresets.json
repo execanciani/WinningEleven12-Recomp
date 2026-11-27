@@ -1,0 +1,16 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "windows",
+      "displayName": "Windows orchestration",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/orchestration"
+    }
+  ],
+  "buildPresets": [
+    { "name": "analyze", "configurePreset": "windows", "targets": ["analyze"] },
+    { "name": "port", "configurePreset": "windows", "targets": ["port"] },
+    { "name": "check", "configurePreset": "windows", "targets": ["check"] }
+  ]
+}
