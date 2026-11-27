@@ -4,6 +4,12 @@ param(
 )
 
 . (Join-Path $PSScriptRoot 'common.ps1')
+
+# EE live recompilation configuration
+if (-not $Headless) {
+    $env:PS2_EE_LIVE_FOCUS = "1"
+}
+
 $game = Join-Path $script:UpstreamRoot 'games\winning-eleven-12-plus'
 $system = Join-Path $game 'disc\SYSTEM.CNF'
 if (-not (Test-Path -LiteralPath $system)) { throw 'Game build is missing. Run scripts/build.ps1 first.' }
